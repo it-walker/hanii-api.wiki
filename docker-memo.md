@@ -7,7 +7,7 @@ touch Dockerfile
 touch .dockerignore
 ```
 
-Dockerfile
+## Dockerfile
 
 ```
 #==================================================
@@ -51,4 +51,12 @@ COPY --from=build /app/dist /app/dist
 COPY --from=node_modules /app/node_modules /app/node_modules
 
 CMD ["dist/main"]
+```
+
+## .dockerignore
+
+```
+.git/
+node_modules/
+dist/
 ```
