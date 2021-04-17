@@ -60,3 +60,11 @@ CMD ["dist/main"]
 node_modules/
 dist/
 ```
+
+## イメージをビルド
+
+作成した Dockerfile をビルドします。
+
+```
+docker build --tag nestjs-docker .
+```
