@@ -68,3 +68,7 @@ dist/
 ```
 docker build --tag nestjs-docker .
 ```
+
+```
+docker run -d -p 3000:3000 --name hanii-api nestjs-docker
+```
