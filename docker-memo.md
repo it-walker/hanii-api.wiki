@@ -79,6 +79,12 @@ services:
         target: /api-server
 ```
 
+### docker-composeのチェック
+
+```
+docker-compose -f docker-compose.yml config
+```
+
 ## イメージをビルド
 
 作成した Dockerfile をビルドします。
