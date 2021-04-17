@@ -5,6 +5,7 @@ Dockerfile と .dockerignore のファイルを作成します。
 ```
 touch Dockerfile
 touch .dockerignore
+touch docker-compose.yml
 ```
 
 ## Dockerfile
@@ -59,6 +60,23 @@ CMD ["dist/main"]
 .git/
 node_modules/
 dist/
+```
+
+## docker-compose.yml
+
+```
+version: '3.7'
+services:
+  api-server:
+    build: .
+    tty: true
+    restart: always
+    ports:
+      - '3000:3000'
+    volumes:
+      - type: bind
+        source: .
+        target: /api-server
 ```
 
 ## イメージをビルド
